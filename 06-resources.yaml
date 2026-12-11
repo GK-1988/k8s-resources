@@ -12,8 +12,8 @@ metadata:
     jenkins-job: "true"
 spec:
   containers:
-    - name: app
-      image: myapp:v1
+    - name: nginx
+      image: nginx:1.26
       resources:
         requests:
           cpu: "250m"
