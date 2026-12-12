@@ -23,8 +23,9 @@ spec:
   - name: nginx
     image: nginx
     env:
-    - name: COURSE
+    - name: course
       valueFrom:
         configMapKeyRef:
           name: course-info
-          key: COURSE
+          key: course
+
