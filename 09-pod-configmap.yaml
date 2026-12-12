@@ -28,4 +28,10 @@ spec:
         configMapKeyRef:
           name: course-info
           key: course
+    - name: trainer
+      valueFrom:
+        configMapKeyRef:
+          name: course-info
+          key: trainer
+
 
