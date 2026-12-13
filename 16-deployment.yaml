@@ -10,6 +10,7 @@ spec:
     matchLabels:
       app: nginx
       purpose: deployment
+  # Pod definition. We can't select the name of the pod, so we need to use labels to select the pod. The labels in the pod template must match the selector above.    
   template:
     metadata:
       labels:
