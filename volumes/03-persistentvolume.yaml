@@ -25,7 +25,7 @@ spec:
   storageClassName: ""
   csi:
     driver: ebs.csi.aws.com
-    volumeHandle: REPLACE_WITH_NEW_VOLUME_ID
+    volumeHandle: vol-07b177b1da5254cdc
     fsType: ext4
   nodeAffinity:
     required:
