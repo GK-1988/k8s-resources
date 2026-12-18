@@ -5,7 +5,7 @@ metadata:
   namespace: roboshop
 spec:
   storageClassName: "" # Empty string must be explicitly set otherwise default StorageClass will be set
-  volumeName: mongodb
+  volumeName: mongodb-pv
   accessModes:
     - ReadWriteOnce
   resources:
