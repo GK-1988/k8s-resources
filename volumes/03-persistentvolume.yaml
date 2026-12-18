@@ -1,13 +1,37 @@
+# apiVersion: v1
+# kind: PersistentVolume
+# metadata:
+#   name: mongodb
+# spec:
+#   capacity:
+#     storage: 4Gi
+#   accessModes:
+#     - ReadWriteOnce
+#   csi:
+#     driver: ebs.csi.aws.com
+#     fsType: ext4
+#     volumeHandle: vol-071bb09a59c8387c8
+---
 apiVersion: v1
 kind: PersistentVolume
 metadata:
-  name: mongodb
+  name: mongodb-pv
 spec:
   capacity:
     storage: 4Gi
   accessModes:
     - ReadWriteOnce
+  persistentVolumeReclaimPolicy: Retain
+  storageClassName: ""
   csi:
     driver: ebs.csi.aws.com
+    volumeHandle: REPLACE_WITH_NEW_VOLUME_ID
     fsType: ext4
-    volumeHandle: vol-071bb09a59c8387c8
+  nodeAffinity:
+    required:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: topology.kubernetes.io/zone
+              operator: In
+              values:
+                - us-east-1c 
