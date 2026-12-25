@@ -35,7 +35,7 @@ spec:
           - key: topology.kubernetes.io/zone
             operator: In # OR condition
             values:
-            - us-east-1a
+            - us-east-1d
             - us-east-1c
   containers:
   - name: nginx
