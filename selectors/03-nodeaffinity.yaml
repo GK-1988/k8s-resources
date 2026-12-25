@@ -4,8 +4,7 @@ metadata:
   name: na
 spec:
   affinity:
-    nodeAffinity:
-      
+    nodeAffinity:      
       requiredDuringSchedulingIgnoredDuringExecution:
         nodeSelectorTerms:
         - matchExpressions:
