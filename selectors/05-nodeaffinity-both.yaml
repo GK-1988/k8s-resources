@@ -13,17 +13,26 @@ spec:
             operator: In
             values:
             - roboshop
+          - key: topology.kubernetes.io/zone
+            operator: In # OR condition
+            values:
+            - us-east-1a
+            
       - weight: 10
         preference:
           matchExpressions:
+          # - key: project
+          #   operator: In
+          #   values:
+          #   - roboshop
           - key: project
             operator: In
             values:
-            - roboshop
-          - key: gpu
-            operator: In
-            values:
-            - "true"
+            - "amazon"
+          # - key: gpu
+          #   operator: In
+          #   values:
+          #   - "true"
       requiredDuringSchedulingIgnoredDuringExecution:
         nodeSelectorTerms:
         - matchExpressions:
